@@ -17,12 +17,22 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.0",
+      "version": "0.2.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "Erste Version: Titelbildschirm mit Fahrt an der Küste. Halte den Bildschirm gedrückt, um Tempo zu machen.",
-      "size": 114693,
-      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.1.0/KaiganRush.ipa",
+      "versionDescription": "Jetzt wird gefahren: Mit dem Hayate geht es über die Shirahama Coast, vorbei an Strand und Klippen, durch den Tunnel, über die rote Hängebrücke und durch die Hafenstadt. Kurz vom Gas gehen oder bremsen und einlenken startet den Drift, Gegenlenken fängt den Wagen ein. Mit Touch-Steuerung, Rundenzeiten und Pause.",
+      "size": 196356,
+      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.2.0/KaiganRush.ipa",
       "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "2",
+          "date": "2026-12-25",
+          "localizedDescription": "Jetzt wird gefahren: Mit dem Hayate geht es über die Shirahama Coast, vorbei an Strand und Klippen, durch den Tunnel, über die rote Hängebrücke und durch die Hafenstadt. Kurz vom Gas gehen oder bremsen und einlenken startet den Drift, Gegenlenken fängt den Wagen ein. Mit Touch-Steuerung, Rundenzeiten und Pause.",
+          "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.2.0/KaiganRush.ipa",
+          "size": 196356,
+          "minOSVersion": "18.0",
+          "sha256": "d558a8207944f26d2cc6d82dfac1c74ffa98b4eb384aac48dc44df2992485ec5"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "1",
