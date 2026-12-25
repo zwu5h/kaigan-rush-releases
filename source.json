@@ -1,0 +1,40 @@
+{
+  "name": "KAIGAN RUSH",
+  "identifier": "de.kaigan.source",
+  "sourceURL": "https://raw.githubusercontent.com/zwu5h/kaigan-rush-releases/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/zwu5h/kaigan-rush-releases/main/AppIcon.png",
+  "tintColor": "FF3B30",
+  "apps": [
+    {
+      "name": "KAIGAN RUSH",
+      "bundleIdentifier": "de.kaigan.rush",
+      "developerName": "zwu5h",
+      "iconURL": "https://raw.githubusercontent.com/zwu5h/kaigan-rush-releases/main/AppIcon.png",
+      "tintColor": "FF3B30",
+      "subtitle": "Arcade-Rennen an der Küste",
+      "localizedDescription": "Japanischer Arcade-Racer im Low-Poly-Stil der Neunziger. Das Spiel entsteht gerade, neue Inhalte kommen mit jeder Version. Offline spielbar im Querformat.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.0",
+      "versionDate": "2026-12-25",
+      "versionDescription": "Erste Version: Titelbildschirm mit Fahrt an der Küste. Halte den Bildschirm gedrückt, um Tempo zu machen.",
+      "size": 114693,
+      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.1.0/KaiganRush.ipa",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-25",
+          "localizedDescription": "Erste Version: Titelbildschirm mit Fahrt an der Küste. Halte den Bildschirm gedrückt, um Tempo zu machen.",
+          "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.1.0/KaiganRush.ipa",
+          "size": 114693,
+          "minOSVersion": "18.0",
+          "sha256": "418389bc11c312ca7d911ae848736cc0ad43bf2ba9c482e867aafdb3337a3f2c"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
