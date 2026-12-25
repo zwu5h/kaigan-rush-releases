@@ -12,17 +12,27 @@
       "iconURL": "https://raw.githubusercontent.com/zwu5h/kaigan-rush-releases/main/AppIcon.png",
       "tintColor": "FF3B30",
       "subtitle": "Arcade-Rennen an der Küste",
-      "localizedDescription": "Japanischer Arcade-Racer im Geist der Spielhalle: drei Strecken, fünf Autos zum Anpassen, Verfolger- und Cockpitkamera. Das Spiel entsteht gerade, neue Inhalte kommen mit jeder Version. Offline spielbar im Querformat.",
+      "localizedDescription": "Japanischer Arcade-Racer im Geist der Spielhalle: sieben Strecken, Karriere mit fünf Cups, freies Rennen, fünf Autos zum Anpassen, Verfolger- und Cockpitkamera. Das Spiel entsteht gerade, neue Inhalte kommen mit jeder Version. Offline spielbar im Querformat.",
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.6.1",
+      "version": "0.7.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "Handbremse und Drift setzen weich ein und klingen weich aus. Bäume, Häuser, Schilder und Masten stehen nicht mehr ineinander.",
-      "size": 1628568,
-      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.6.1/KaiganRush.ipa",
+      "versionDescription": "Drei neue Strecken: Fubuki Ridge im Schnee, Homura Caldera am Vulkan mit Lavasee und Takemori Mist im nebligen Bambuswald. Neuer Karrieremodus mit fünf Cups, Medaillen und Münzen, mit denen du weitere Autos kaufst. Neuer Modus „Freies Rennen“: Strecke und eigenes Auto wählen und losfahren.",
+      "size": 1672567,
+      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.7.0/KaiganRush.ipa",
       "versions": [
+        {
+          "version": "0.7.0",
+          "buildVersion": "8",
+          "date": "2026-12-25",
+          "localizedDescription": "Drei neue Strecken: Fubuki Ridge im Schnee, Homura Caldera am Vulkan mit Lavasee und Takemori Mist im nebligen Bambuswald. Neuer Karrieremodus mit fünf Cups, Medaillen und Münzen, mit denen du weitere Autos kaufst. Neuer Modus „Freies Rennen“: Strecke und eigenes Auto wählen und losfahren.",
+          "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.7.0/KaiganRush.ipa",
+          "size": 1672567,
+          "minOSVersion": "18.0",
+          "sha256": "c476d7083847c365561f4163cda18397313f02de7cfd6aedd83f1e79ce3a25e7"
+        },
         {
           "version": "0.6.1",
           "buildVersion": "7",
