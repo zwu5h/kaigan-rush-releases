@@ -17,12 +17,22 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.6.0",
+      "version": "0.6.1",
       "versionDate": "2026-12-25",
-      "versionDescription": "Autos sind jetzt fest und stoßen richtig zusammen. Tempo zählt in Kurven, die Straßen sind enger und der Handbremsdrift bleibt auf der Strecke. Echter Rückspiegel, neue Kamera vor der Windschutzscheibe, aufgeräumte Anzeige, neue Handbremse und Nitro-Taste. Neu: Credits, Ränge, Autokauf und Tuning. Detailliertere Autos.",
-      "size": 1611503,
-      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.6.0/KaiganRush.ipa",
+      "versionDescription": "Handbremse und Drift setzen weich ein und klingen weich aus. Bäume, Häuser, Schilder und Masten stehen nicht mehr ineinander.",
+      "size": 1628568,
+      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.6.1/KaiganRush.ipa",
       "versions": [
+        {
+          "version": "0.6.1",
+          "buildVersion": "7",
+          "date": "2026-12-25",
+          "localizedDescription": "Handbremse und Drift setzen weich ein und klingen weich aus. Bäume, Häuser, Schilder und Masten stehen nicht mehr ineinander.",
+          "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.6.1/KaiganRush.ipa",
+          "size": 1628568,
+          "minOSVersion": "18.0",
+          "sha256": "474ad2194b5aa16f0fbb255c2b06be621a2dead5b189a3a06588641b33f5fbd9"
+        },
         {
           "version": "0.6.0",
           "buildVersion": "6",
