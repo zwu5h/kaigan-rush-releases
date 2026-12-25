@@ -17,12 +17,22 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.8.0",
+      "version": "0.9.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "Alle sieben Strecken neu als enge Bergpässe mit Kehren, Stützmauern und nummerierten Kehrenschildern. Der Drift lässt sich mit Gas und passendem Tempo jetzt so lange halten, wie du willst, und läuft weich aus. Kräftige Einschläge in die Leitplanke kosten deutlich mehr Tempo. Bestzeiten beginnen auf den neuen Strecken von vorn.",
-      "size": 1681244,
-      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.8.0/KaiganRush.ipa",
+      "versionDescription": "Volle Drifts: Voll einlenken und Gas halten stellt das Auto quer und bringt es so um die ganze Kehre. In S-Kurven schwenkt der Drift direkt auf die andere Seite. Mehr Reifenrauch und eine ruhigere Kamera im Drift.",
+      "size": 1682290,
+      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.9.0/KaiganRush.ipa",
       "versions": [
+        {
+          "version": "0.9.0",
+          "buildVersion": "10",
+          "date": "2026-12-25",
+          "localizedDescription": "Volle Drifts: Voll einlenken und Gas halten stellt das Auto quer und bringt es so um die ganze Kehre. In S-Kurven schwenkt der Drift direkt auf die andere Seite. Mehr Reifenrauch und eine ruhigere Kamera im Drift.",
+          "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.9.0/KaiganRush.ipa",
+          "size": 1682290,
+          "minOSVersion": "18.0",
+          "sha256": "55a471bb3ca3c33abc641a3b5e83aa4bde4ac8a20f27c4da1907d369aebc21d1"
+        },
         {
           "version": "0.8.0",
           "buildVersion": "9",
