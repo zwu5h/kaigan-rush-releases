@@ -12,17 +12,27 @@
       "iconURL": "https://raw.githubusercontent.com/zwu5h/kaigan-rush-releases/main/AppIcon.png",
       "tintColor": "FF3B30",
       "subtitle": "Arcade-Rennen an der Küste",
-      "localizedDescription": "Japanischer Arcade-Racer an der Küste im Geist der Spielhalle. Das Spiel entsteht gerade, neue Inhalte kommen mit jeder Version. Offline spielbar im Querformat.",
+      "localizedDescription": "Japanischer Arcade-Racer im Geist der Spielhalle: drei Strecken, fünf Autos zum Anpassen, Verfolger- und Cockpitkamera. Das Spiel entsteht gerade, neue Inhalte kommen mit jeder Version. Offline spielbar im Querformat.",
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.3.0",
+      "version": "0.4.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "Erstes richtiges Rennen auf Shirahama Coast: elf Gegner, drei Runden, Zeitlimit mit Kontrollpunkten, neue Anzeige, Motor- und Reifengeräusche. Dazu detailliertere Grafik, eigene Schrift und eine neue Ergebnisansicht. Das Fahrgefühl ist unverändert.",
-      "size": 278798,
-      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.3.0/KaiganRush.ipa",
+      "versionDescription": "Drei Strecken: Shirahama Coast erweitert, dazu Neon Bayside bei Nacht und Momiji Pass mit Serpentinen. Fünf Autos, in der Garage anpassbar. Cockpitkamera, Drift nur noch per eigener Taste, ruhigere Lenkung bei hohem Tempo, stärkere Gegner in drei Stufen.",
+      "size": 1289535,
+      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.4.0/KaiganRush.ipa",
       "versions": [
+        {
+          "version": "0.4.0",
+          "buildVersion": "4",
+          "date": "2026-12-25",
+          "localizedDescription": "Drei Strecken: Shirahama Coast erweitert, dazu Neon Bayside bei Nacht und Momiji Pass mit Serpentinen. Fünf Autos, in der Garage anpassbar. Cockpitkamera, Drift nur noch per eigener Taste, ruhigere Lenkung bei hohem Tempo, stärkere Gegner in drei Stufen.",
+          "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.4.0/KaiganRush.ipa",
+          "size": 1289535,
+          "minOSVersion": "18.0",
+          "sha256": "a165ce036faf7d6a8b8ec520e1312a0e7e98b6578738b878b64f4d3e3f8190e1"
+        },
         {
           "version": "0.3.0",
           "buildVersion": "3",
