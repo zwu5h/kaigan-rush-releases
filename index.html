@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a1a45">
+<title>KAIGAN RUSH · iPhone</title>
+<link rel="icon" href="AppIcon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a1a45;color:#f6f7fa;font:16px/1.5 system-ui,sans-serif;min-height:100svh;display:grid;place-items:center}
+main{width:min(100%,480px);padding:30px 24px}header{display:flex;align-items:center;gap:14px}img{border-radius:20%;border:1px solid #393b42}
+h1{font-size:clamp(23px,7vw,33px);letter-spacing:-.04em;font-style:italic;line-height:1;margin:0;font-weight:950}em{color:#ff3b30}
+small{font-size:13px;color:#c2c5cf}p{color:#c2c5cf;margin:22px 0}
+a,button{font:inherit;color:inherit}nav a,button{display:block;width:100%;padding:15px 12px;background:#1b3372;border:0;border-radius:10px;font-weight:700;text-decoration:none;text-align:center;margin:10px 0;cursor:pointer}
+nav a:first-child{background:#ff3b30;color:#fff}button{background:none;border:1px solid #484e58}
+code{font-size:13px;color:#ddd;overflow-wrap:anywhere;display:block;margin:10px 0 16px}footer{margin-top:22px;border-top:1px solid #383a40;padding-top:16px}
+</style>
+<main>
+<header><img width="66" height="66" alt="" src="AppIcon.png"><div><h1>KAIGAN <em>RUSH</em></h1><small>iOS 18+ · Offline · Querformat</small></div></header>
+<p>Füge die Quelle einmal auf deinem iPhone hinzu. Dort findest du das Spiel und künftige Updates.</p>
+<nav>
+<a href="altstore-classic://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fzwu5h%2Fkaigan-rush-releases%2Fmain%2Fsource.json">In AltStore Classic hinzufügen</a>
+<a href="feather://source/https://raw.githubusercontent.com/zwu5h/kaigan-rush-releases/main/source.json">In Feather hinzufügen</a>
+</nav>
+<button id="copy">Quelladresse kopieren</button>
+<code id="url">https://raw.githubusercontent.com/zwu5h/kaigan-rush-releases/main/source.json</code>
+<small>Öffnet sich die App nicht? Kopiere die Adresse und füge sie unter „Quellen“ über das Pluszeichen ein. Die App muss beim Installieren signiert werden.</small>
+<footer><a href="https://github.com/zwu5h/kaigan-rush-releases/releases/latest/download/KaiganRush.ipa">IPA direkt laden</a> · <a href="https://github.com/zwu5h/kaigan-rush-releases/releases">Versionen</a></footer>
+</main>
+<script>
+document.querySelector('#copy').onclick=async function(){
+const node=document.querySelector('#url');
+try{await navigator.clipboard.writeText(node.textContent);this.textContent='Adresse kopiert'}
+catch{const range=document.createRange();range.selectNodeContents(node);getSelection().removeAllRanges();getSelection().addRange(range);this.textContent='Markierte Adresse kopieren'}
+}
+</script>
+</html>
