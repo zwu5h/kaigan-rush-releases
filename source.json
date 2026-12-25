@@ -17,12 +17,22 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.4.0",
+      "version": "0.5.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "Drei Strecken: Shirahama Coast erweitert, dazu Neon Bayside bei Nacht und Momiji Pass mit Serpentinen. Fünf Autos, in der Garage anpassbar. Cockpitkamera, Drift nur noch per eigener Taste, ruhigere Lenkung bei hohem Tempo, stärkere Gegner in drei Stufen.",
-      "size": 1289535,
-      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.4.0/KaiganRush.ipa",
+      "versionDescription": "Neue Nachtstrecke Yozakura Pass mit Kirschblüten und Kehren, alle Strecken im Stil japanischer Bergpässe. Gezeichnete Pedale und Handbremse, Drift auch ohne Handbremse. Gegner in fünf Stufen, die den Führenden jagen und angreifen. Dazu Windschatten, RUSH und Driftpunkte.",
+      "size": 1332279,
+      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.5.0/KaiganRush.ipa",
       "versions": [
+        {
+          "version": "0.5.0",
+          "buildVersion": "5",
+          "date": "2026-12-25",
+          "localizedDescription": "Neue Nachtstrecke Yozakura Pass mit Kirschblüten und Kehren, alle Strecken im Stil japanischer Bergpässe. Gezeichnete Pedale und Handbremse, Drift auch ohne Handbremse. Gegner in fünf Stufen, die den Führenden jagen und angreifen. Dazu Windschatten, RUSH und Driftpunkte.",
+          "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.5.0/KaiganRush.ipa",
+          "size": 1332279,
+          "minOSVersion": "18.0",
+          "sha256": "2b24fbd8695250736df8f414864df9e23819dcd35346f250fa78c9bdef3d110c"
+        },
         {
           "version": "0.4.0",
           "buildVersion": "4",
