@@ -17,12 +17,22 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.5.0",
+      "version": "0.6.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "Neue Nachtstrecke Yozakura Pass mit Kirschblüten und Kehren, alle Strecken im Stil japanischer Bergpässe. Gezeichnete Pedale und Handbremse, Drift auch ohne Handbremse. Gegner in fünf Stufen, die den Führenden jagen und angreifen. Dazu Windschatten, RUSH und Driftpunkte.",
-      "size": 1332279,
-      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.5.0/KaiganRush.ipa",
+      "versionDescription": "Autos sind jetzt fest und stoßen richtig zusammen. Tempo zählt in Kurven, die Straßen sind enger und der Handbremsdrift bleibt auf der Strecke. Echter Rückspiegel, neue Kamera vor der Windschutzscheibe, aufgeräumte Anzeige, neue Handbremse und Nitro-Taste. Neu: Credits, Ränge, Autokauf und Tuning. Detailliertere Autos.",
+      "size": 1611503,
+      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.6.0/KaiganRush.ipa",
       "versions": [
+        {
+          "version": "0.6.0",
+          "buildVersion": "6",
+          "date": "2026-12-25",
+          "localizedDescription": "Autos sind jetzt fest und stoßen richtig zusammen. Tempo zählt in Kurven, die Straßen sind enger und der Handbremsdrift bleibt auf der Strecke. Echter Rückspiegel, neue Kamera vor der Windschutzscheibe, aufgeräumte Anzeige, neue Handbremse und Nitro-Taste. Neu: Credits, Ränge, Autokauf und Tuning. Detailliertere Autos.",
+          "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.6.0/KaiganRush.ipa",
+          "size": 1611503,
+          "minOSVersion": "18.0",
+          "sha256": "463d3c762750835d84c330274ef2788ef45f42ca7a5cd0a78a0ecf49d970b989"
+        },
         {
           "version": "0.5.0",
           "buildVersion": "5",
