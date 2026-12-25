@@ -12,17 +12,27 @@
       "iconURL": "https://raw.githubusercontent.com/zwu5h/kaigan-rush-releases/main/AppIcon.png",
       "tintColor": "FF3B30",
       "subtitle": "Arcade-Rennen an der Küste",
-      "localizedDescription": "Japanischer Arcade-Racer im Low-Poly-Stil der Neunziger. Das Spiel entsteht gerade, neue Inhalte kommen mit jeder Version. Offline spielbar im Querformat.",
+      "localizedDescription": "Japanischer Arcade-Racer an der Küste im Geist der Spielhalle. Das Spiel entsteht gerade, neue Inhalte kommen mit jeder Version. Offline spielbar im Querformat.",
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.2.0",
+      "version": "0.3.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "Jetzt wird gefahren: Mit dem Hayate geht es über die Shirahama Coast, vorbei an Strand und Klippen, durch den Tunnel, über die rote Hängebrücke und durch die Hafenstadt. Kurz vom Gas gehen oder bremsen und einlenken startet den Drift, Gegenlenken fängt den Wagen ein. Mit Touch-Steuerung, Rundenzeiten und Pause.",
-      "size": 196356,
-      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.2.0/KaiganRush.ipa",
+      "versionDescription": "Erstes richtiges Rennen auf Shirahama Coast: elf Gegner, drei Runden, Zeitlimit mit Kontrollpunkten, neue Anzeige, Motor- und Reifengeräusche. Dazu detailliertere Grafik, eigene Schrift und eine neue Ergebnisansicht. Das Fahrgefühl ist unverändert.",
+      "size": 278798,
+      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.3.0/KaiganRush.ipa",
       "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "3",
+          "date": "2026-12-25",
+          "localizedDescription": "Erstes richtiges Rennen auf Shirahama Coast: elf Gegner, drei Runden, Zeitlimit mit Kontrollpunkten, neue Anzeige, Motor- und Reifengeräusche. Dazu detailliertere Grafik, eigene Schrift und eine neue Ergebnisansicht. Das Fahrgefühl ist unverändert.",
+          "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.3.0/KaiganRush.ipa",
+          "size": 278798,
+          "minOSVersion": "18.0",
+          "sha256": "d99b4f31cce70e7513a87f51d7167f638719e1a1a233fdaca92e20be21f0f727"
+        },
         {
           "version": "0.2.0",
           "buildVersion": "2",
