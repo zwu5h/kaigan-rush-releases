@@ -17,12 +17,22 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.7.0",
+      "version": "0.8.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "Drei neue Strecken: Fubuki Ridge im Schnee, Homura Caldera am Vulkan mit Lavasee und Takemori Mist im nebligen Bambuswald. Neuer Karrieremodus mit fünf Cups, Medaillen und Münzen, mit denen du weitere Autos kaufst. Neuer Modus „Freies Rennen“: Strecke und eigenes Auto wählen und losfahren.",
-      "size": 1672567,
-      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.7.0/KaiganRush.ipa",
+      "versionDescription": "Alle sieben Strecken neu als enge Bergpässe mit Kehren, Stützmauern und nummerierten Kehrenschildern. Der Drift lässt sich mit Gas und passendem Tempo jetzt so lange halten, wie du willst, und läuft weich aus. Kräftige Einschläge in die Leitplanke kosten deutlich mehr Tempo. Bestzeiten beginnen auf den neuen Strecken von vorn.",
+      "size": 1681244,
+      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.8.0/KaiganRush.ipa",
       "versions": [
+        {
+          "version": "0.8.0",
+          "buildVersion": "9",
+          "date": "2026-12-25",
+          "localizedDescription": "Alle sieben Strecken neu als enge Bergpässe mit Kehren, Stützmauern und nummerierten Kehrenschildern. Der Drift lässt sich mit Gas und passendem Tempo jetzt so lange halten, wie du willst, und läuft weich aus. Kräftige Einschläge in die Leitplanke kosten deutlich mehr Tempo. Bestzeiten beginnen auf den neuen Strecken von vorn.",
+          "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.8.0/KaiganRush.ipa",
+          "size": 1681244,
+          "minOSVersion": "18.0",
+          "sha256": "15c3d44bdd9340977bbf474e92488d5a8d7f0b786411af9f274e4f5733027a16"
+        },
         {
           "version": "0.7.0",
           "buildVersion": "8",
