@@ -15,14 +15,26 @@
       "localizedDescription": "Japanischer Arcade-Racer im Geist der Spielhalle: sieben Strecken, Karriere mit fünf Cups, freies Rennen, fünf Autos zum Anpassen, Verfolger- und Cockpitkamera. Das Spiel entsteht gerade, neue Inhalte kommen mit jeder Version. Offline spielbar im Querformat.",
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSMotionUsageDescription": "KAIGAN RUSH nutzt die Neigung des iPhones zum Lenken im Gyro-Modus."
+        }
       },
-      "version": "0.9.2",
+      "version": "0.10.0",
       "versionDate": "2026-12-26",
-      "versionDescription": "Enge Kehren lassen sich mit der Handbremse schneller durchdriften. Bei 90 bis 100 km/h einlenken, den Hebel kurz ziehen und wieder Gas geben. Auch bei längerem Ziehen bleibt mehr Tempo erhalten. Bei vollem Lenkeinschlag sind jetzt Driftwinkel bis rund 80° möglich. Auf NORMAL schließen die direkten Verfolger etwas schneller auf.",
-      "size": 1682835,
-      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.9.2/KaiganRush.ipa",
+      "versionDescription": "Neu in SETTINGS sind Pfeiltasten, Gyro und Touch-Lenkrad, Auto-Gas, Lenkempfindlichkeit, getrennte Lautstärken, Funk und Vibration. Für Gyro das iPhone beim Start und Fortsetzen gerade halten. Neue Schalt-, Handbrems- und RUSH-Geräusche. 63 Funksprüche mit Reaktionen auf Mehrfachüberholungen. 20 Karrieremissionen mit Münzen und fünf freischaltbaren Lackfarben. Überarbeitete Start-, Renn- und Karriereanzeigen.",
+      "size": 1718319,
+      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.10.0/KaiganRush.ipa",
       "versions": [
+        {
+          "version": "0.10.0",
+          "buildVersion": "13",
+          "date": "2026-12-26",
+          "localizedDescription": "Neu in SETTINGS sind Pfeiltasten, Gyro und Touch-Lenkrad, Auto-Gas, Lenkempfindlichkeit, getrennte Lautstärken, Funk und Vibration. Für Gyro das iPhone beim Start und Fortsetzen gerade halten. Neue Schalt-, Handbrems- und RUSH-Geräusche. 63 Funksprüche mit Reaktionen auf Mehrfachüberholungen. 20 Karrieremissionen mit Münzen und fünf freischaltbaren Lackfarben. Überarbeitete Start-, Renn- und Karriereanzeigen.",
+          "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.10.0/KaiganRush.ipa",
+          "size": 1718319,
+          "minOSVersion": "18.0",
+          "sha256": "7bb1e12d96b23b2fc237cd109c6a91f5d0264de42c9a53c8f8e0ad1681992f6d"
+        },
         {
           "version": "0.9.2",
           "buildVersion": "12",
