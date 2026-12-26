@@ -17,12 +17,22 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.9.0",
-      "versionDate": "2026-12-25",
-      "versionDescription": "Volle Drifts: Voll einlenken und Gas halten stellt das Auto quer und bringt es so um die ganze Kehre. In S-Kurven schwenkt der Drift direkt auf die andere Seite. Mehr Reifenrauch und eine ruhigere Kamera im Drift.",
-      "size": 1682290,
-      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.9.0/KaiganRush.ipa",
+      "version": "0.9.2",
+      "versionDate": "2026-12-26",
+      "versionDescription": "Enge Kehren lassen sich mit der Handbremse schneller durchdriften. Bei 90 bis 100 km/h einlenken, den Hebel kurz ziehen und wieder Gas geben. Auch bei längerem Ziehen bleibt mehr Tempo erhalten. Bei vollem Lenkeinschlag sind jetzt Driftwinkel bis rund 80° möglich. Auf NORMAL schließen die direkten Verfolger etwas schneller auf.",
+      "size": 1682835,
+      "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.9.2/KaiganRush.ipa",
       "versions": [
+        {
+          "version": "0.9.2",
+          "buildVersion": "12",
+          "date": "2026-12-26",
+          "localizedDescription": "Enge Kehren lassen sich mit der Handbremse schneller durchdriften. Bei 90 bis 100 km/h einlenken, den Hebel kurz ziehen und wieder Gas geben. Auch bei längerem Ziehen bleibt mehr Tempo erhalten. Bei vollem Lenkeinschlag sind jetzt Driftwinkel bis rund 80° möglich. Auf NORMAL schließen die direkten Verfolger etwas schneller auf.",
+          "downloadURL": "https://github.com/zwu5h/kaigan-rush-releases/releases/download/v0.9.2/KaiganRush.ipa",
+          "size": 1682835,
+          "minOSVersion": "18.0",
+          "sha256": "e582365b571eeba7866e9a1ebbbf79bc8514722c0cfaa746d095d4d29e0602a9"
+        },
         {
           "version": "0.9.0",
           "buildVersion": "10",
